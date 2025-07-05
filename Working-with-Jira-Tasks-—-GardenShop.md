@@ -32,7 +32,31 @@
 git checkout dev
 git pull origin dev
 git checkout -b feature/GARDENSHOP-17-favorite-delete
+```
 
-
-
+Шаблон имени ветки:
+```
 feature/GARDENSHOP-XX-description
+```
+
+
+
+Через IntelliJ IDEA
+	1.	Меню Git → Branches → + New Branch
+	2.	Ввести имя ветки:
+feature/GARDENSHOP-17-favorite-delete
+	3.	Убедиться, что она отходит от dev
+	4.	Нажать “Create and Checkout”
+
+⸻
+
+3️⃣ Как делать коммиты с Jira-ключом
+
+Каждый коммит должен содержать ключ Jira, например:
+
+
+```
+git add .
+git commit -m "GARDENSHOP-17: implement DELETE from favorite controller"
+git push origin feature/GARDENSHOP-17-favorite-delete
+```
