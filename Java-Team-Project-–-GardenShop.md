@@ -65,7 +65,7 @@ git clone https://github.com/Vladiradi/java-team-gardenshop.git
 
 | Участник            | Контакты                           | Вклад в проект |
 |---------------------|------------------------------------|----------------|
-| Vladimir Ryzhov     | [LinkedIn](https://linkedin.com/in/) | Архитектура    |
+| Vladimir Ryzhov     | [LinkedIn](https://linkedin.com/in/) | -   |
 | Arkady Zon          | [LinkedIn](https://linkedin.com/in/) | -              |
 | Anyuta Boldt        | [LinkedIn](https://linkedin.com/in/) | -              |
 | Liudmyla Iermolenko | [LinkedIn](https://linkedin.com/in/) | -              |
