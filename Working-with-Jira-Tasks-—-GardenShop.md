@@ -45,7 +45,10 @@ feature/GARDENSHOP-XX-description
 
 	1.	Меню Git → Branches → + New Branch
 	2.	Ввести имя ветки:
+
+```
 feature/GARDENSHOP-17-favorite-delete
+```
 	3.	Убедиться, что она отходит от dev
 	4.	Нажать “Create and Checkout”
 
