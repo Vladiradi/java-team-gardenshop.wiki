@@ -1,0 +1,1 @@
+https://www.figma.com/design/SDNWLzCWkh9ZXdCpWEaByv/project-frontend?node-id=0-1&p=f&t=ycjQCARKGx0e5VUY-0
