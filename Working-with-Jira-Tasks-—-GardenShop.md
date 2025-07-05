@@ -41,7 +41,8 @@ feature/GARDENSHOP-XX-description
 
 
 
-Через IntelliJ IDEA
+### 💻 Через IntelliJ IDEA
+
 	1.	Меню Git → Branches → + New Branch
 	2.	Ввести имя ветки:
 feature/GARDENSHOP-17-favorite-delete
