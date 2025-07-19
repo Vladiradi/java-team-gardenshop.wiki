@@ -7,3 +7,9 @@
 git checkout main
 git pull origin main
 ```
+2. Создание новой ветки под задачу
+	•	Создайте новую ветку с номером задачи из Jira:
+	•	Можно воспользоваться кнопкой “Create branch” прямо из задачи в Jira (Development → Create branch), ветка создастся автоматически и подцепится к задаче.
+	•	Либо вручную:
+![1](https://github.com/user-attachments/assets/470aa2b5-d830-47f3-82d6-d38a8be50a17)
+
