@@ -4,8 +4,8 @@
 	•	Обновите ветку:
 
 ```
-git checkout main
-git pull origin main
+git checkout dev
+git pull origin dev
 ```
 2. Создание новой ветки под задачу
 	•	Создайте новую ветку с номером задачи из Jira:
